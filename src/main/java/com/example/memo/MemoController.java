@@ -16,8 +16,13 @@ public class MemoController {
     }
 
     @GetMapping("/")
-    public String list(Model model) {
-        model.addAttribute("memos", memoRepository.findAllByOrderByIdDesc());
+    public String list(@RequestParam(required = false) String q, Model model) {
+        if (q == null || q.isBlank()) {
+            model.addAttribute("memos", memoRepository.findAllByOrderByIdDesc());
+        } else {
+            model.addAttribute("memos", memoRepository.findByContentContainingOrderByIdDesc(q));
+        }
+        model.addAttribute("q", q);
         return "index";
     }
 
