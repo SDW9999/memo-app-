@@ -1,0 +1,7 @@
+# mysql 프로필: SPRING_PROFILES_ACTIVE=mysql 일 때 사용합니다.
+# 접속 정보는 환경 변수로 받습니다. 비밀번호를 이 파일에 직접 쓰지 않습니다.
+spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:memo}
+    username: ${DB_USERNAME:memo}
+    password: ${DB_PASSWORD}

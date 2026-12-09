@@ -1,0 +1,9 @@
+# 기본 프로필: 앱 안에 내장된 H2 DB를 씁니다(앱을 끄면 메모가 사라집니다).
+spring:
+  application:
+    name: memo-app
+  datasource:
+    url: jdbc:h2:mem:memodb
+  jpa:
+    hibernate:
+      ddl-auto: update
