@@ -14,7 +14,7 @@
 <body>
 <h1>나의 메모장</h1>
 <form action="/memos" method="post">
-    <input name="content" placeholder="메모를 입력하세요" required>
+    <input name="content" placeholder="무엇을 기억해 둘까요?" required>
     <button type="submit">메모 저장</button>
 </form>
 <p th:text="|메모 ${memos.size()}개|">메모 0개</p>
