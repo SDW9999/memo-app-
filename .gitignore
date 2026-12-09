@@ -11,3 +11,6 @@ out/
 # 운영체제가 만드는 파일
 .DS_Store
 Thumbs.db
+
+# 비밀번호가 담긴 파일
+.env
