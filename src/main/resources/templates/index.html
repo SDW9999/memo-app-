@@ -17,6 +17,7 @@
     <input name="content" placeholder="메모를 입력하세요" required>
     <button type="submit">저장</button>
 </form>
+<p th:text="|메모 ${memos.size()}개|">메모 0개</p>
 <ul>
     <li th:each="memo : ${memos}">
         <span th:text="${memo.content}">메모 내용</span>
