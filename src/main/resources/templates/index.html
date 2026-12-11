@@ -29,6 +29,6 @@
     </li>
 </ul>
 <p th:if="${memos.isEmpty() and #strings.isEmpty(q)}">아직 메모가 없습니다.</p>
-<p th:if="${memos.isEmpty() and !#strings.isEmpty(q)}" th:text="|‘${q}’에 대한 검색 결과가 없습니다.|">검색 결과가 없습니다.</p>
+<p th:if="${memos.isEmpty() and !#strings.isEmpty(q)}" th:text="'‘' + ${q} + '’에 대한 검색 결과가 없습니다.'">검색 결과가 없습니다.</p>
 </body>
 </html>
