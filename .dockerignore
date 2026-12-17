@@ -1,0 +1,11 @@
+# Git 기록
+.git
+
+# Gradle과 IntelliJ IDEA가 만드는 폴더
+.gradle
+build
+.idea
+*.iml
+
+# 비밀번호를 담는 파일(6차시)
+.env
